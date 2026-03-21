@@ -1,0 +1,31 @@
+{
+  "name": "jpd2excalidraw",
+  "version": "1.0.0",
+  "description": "Transform Jira Product Discovery roadmaps into Excalidraw diagrams",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "discover-fields": "tsx src/discover-fields.ts",
+    "list-filters": "tsx src/list-filters.ts",
+    "query-view": "tsx src/query-view.ts"
+  },
+  "keywords": [
+    "jira",
+    "jpd",
+    "excalidraw",
+    "roadmap",
+    "visualization"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1"
+  }
+}
